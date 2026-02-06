@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Uttara Kannada Explorer",
+  "description": "A comprehensive digital guide to the lush forests, pristine beaches, and rich heritage of Uttara Kannada District, powered by Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
